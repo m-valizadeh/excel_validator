@@ -1,0 +1,27 @@
+{
+    "columns": {
+        "Email": {
+            "required": true,
+            "type": "string",
+            "pattern": "^[\\w\\.-]+@[\\w\\.-]+\\.\\w+$"
+        },
+        "Age": {
+            "required": true,
+            "type": "number",
+            "min": 0,
+            "max": 120
+        },
+        "Country": {
+            "required": false,
+            "type": "string"
+        },
+        "Salary": {
+            "required": false,
+            "type": "number",
+            "min": 0
+        }
+    },
+    "unique_keys": [
+        "Email"
+    ]
+}
